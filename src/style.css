@@ -1,1 +1,195 @@
 @import "tailwindcss";
+
+/* Glowing orbs */
+.orb {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(90px);
+    pointer-events: none;
+    animation: float 12s ease-in-out infinite alternate;
+}
+
+.orb-one {
+    width: 300px;
+    height: 300px;
+    top: 10%;
+    left: -100px;
+    background: rgba(37, 99, 235, 0.22);
+}
+
+.orb-two {
+    width: 350px;
+    height: 350px;
+    right: -100px;
+    bottom: 0;
+    background: rgba(29, 78, 216, 0.18);
+    animation-delay: -5s;
+}
+
+.orb-three {
+    width: 180px;
+    height: 180px;
+    top: 35%;
+    left: 45%;
+    background: rgba(59, 130, 246, 0.12);
+    animation-duration: 16s;
+}
+
+/* Floating animation */
+@keyframes float {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(40px, -30px) scale(1.1);
+    }
+
+    100% {
+        transform: translate(-20px, 30px) scale(0.95);
+    }
+}
+
+/* Hero text glow */
+.glow-text {
+    color: #60a5fa;
+    text-shadow: 0 0 35px rgba(59, 130, 246, 0.3);
+}
+
+/* Profile visual */
+.profile-orb {
+    animation: profile-float 6s ease-in-out infinite;
+}
+
+@keyframes profile-float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Floating information cards */
+.floating-card {
+    animation: card-float 5s ease-in-out infinite;
+}
+
+.floating-card-delay {
+    animation-delay: -2.5s;
+}
+
+@keyframes card-float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Respect user's reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Floating Mini Cubes */
+.floating-cube {
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    border: 1px solid rgba(96, 165, 250, 0.5);
+    background: #2563EB;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.15);
+    pointer-events: none;
+    animation: cube-float 8s ease-in-out infinite;
+}
+
+/* Cube Positions */
+.cube-1 {
+    top: 20%;
+    left: 15%;
+    animation-delay: -3s;
+}
+
+.cube-2 {
+    top: 25%;
+    right: 20%;
+    animation-delay: -2s;
+}
+
+.cube-3 {
+    bottom: 25%;
+    left: 30%;
+    animation-delay: -4s;
+}
+
+.cube-4 {
+    bottom: 30%;
+    right: 15%;
+    animation-delay: -3s;
+}
+
+.cube-5 {
+    top: 65%;
+    left: 12%;
+    animation-delay: -5s;
+}
+
+.cube-6 {
+    top: 35%;
+    right: 40%;
+    animation-delay: -1s;
+}
+
+.cube-7 {
+    top: 30%;
+    left: 40%;
+    animation-delay: -3s;
+}
+
+.cube-8 {
+    top: 48%;
+    right: 30%;
+    animation-delay: -1s;
+}
+
+.cube-9 {
+    top: 55%;
+    left: 45%;
+    animation-delay: -4s;
+}
+
+.cube-10 {
+    right: 40%;
+    bottom: 10%;
+    animation-delay: -2s;
+}
+
+/* Floating Animation */
+@keyframes cube-float {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.35;
+    }
+
+    50% {
+        transform: translateY(-25px) rotate(90deg);
+        opacity: 0.9;
+    }
+}

@@ -1,13 +1,128 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>website-portfolio</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio pribadi Hendrawan Wibowo - Web Developer." />
+  <title>Hendrawan Wibowo | Web Developer</title>
+</head>
+
+<body class="bg-[#0b1120] text-white">
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 z-50 w-full border-b border-white/10 bg-[#0b1120]/70 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+
+      <a href="#" class="text-2xl font-bold tracking-wide text-blue-400">
+        H.
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden items-center gap-8 md:flex">
+        <a href="#" class="text-sm text-blue-400 transition hover:text-blue-300">Home</a>
+        <a href="#about" class="text-sm text-gray-300 transition hover:text-blue-400">About</a>
+        <a href="#skills" class="text-sm text-gray-300 transition hover:text-blue-400">Skills</a>
+        <a href="#projects" class="text-sm text-gray-300 transition hover:text-blue-400">Projects</a>
+      </div>
+
+      <a href="mailto:emailkamu@example.com"
+        class="hidden rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-medium transition hover:bg-blue-500 md:inline-block">
+        Contact Me
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-button" class="text-2xl text-white md:hidden" aria-label="Buka menu navigasi"
+        aria-expanded="false" aria-controls="mobile-menu">
+        ☰
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden border-t border-white/10 bg-[#0b1120]/95 px-6 py-5 md:hidden">
+      <div class="flex flex-col gap-5">
+        <a href="#" class="mobile-link text-sm text-blue-400">Home</a>
+        <a href="#about" class="mobile-link text-sm text-gray-300">About</a>
+        <a href="#skills" class="mobile-link text-sm text-gray-300">Skills</a>
+        <a href="#projects" class="mobile-link text-sm text-gray-300">Projects</a>
+        <a href="mailto:emailkamu@example.com" class="mobile-link text-sm text-blue-400">Contact Me</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero relative flex min-h-screen items-center overflow-hidden px-6 pt-24">
+
+      <!-- Animated Background -->
+
+      <div class="orb orb-one"></div>
+      <div class="orb orb-two"></div>
+      <div class="orb orb-three"></div>
+
+      <!-- Floating Mini Cubes -->
+      <div class="floating-cube cube-1"></div>
+      <div class="floating-cube cube-2"></div>
+      <div class="floating-cube cube-3"></div>
+      <div class="floating-cube cube-4"></div>
+      <div class="floating-cube cube-5"></div>
+      <div class="floating-cube cube-6"></div>
+      <div class="floating-cube cube-7"></div>
+      <div class="floating-cube cube-8"></div>
+      <div class="floating-cube cube-9"></div>
+      <div class="floating-cube cube-10"></div>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 mx-auto flex w-full max-w-7xl items-center py-20">
+
+        <!-- Left Content -->
+        <div class="hero-content">
+          <div
+            class="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-400/10 px-4 py-2">
+            <span class="h-2 w-2 animate-pulse rounded-full bg-blue-400"></span>
+            <span class="text-sm text-blue-300">Web Developer</span>
+          </div>
+
+          <p class="mb-3 text-lg text-gray-400">
+            Halo, saya
+          </p>
+
+          <h1 class="text-4xl leading-tight font-bold tracking-tight sm:text-5xl lg:text-6xl">
+            Hendrawan
+            <span class="glow-text block">Wibowo.</span>
+          </h1>
+
+          <p class="mt-6 max-w-lg text-base leading-8 text-gray-400">
+            Saya seorang mahasiswa Teknik Informatika yang tertarik dengan
+            pengembangan website dan teknologi frontend.
+          </p>
+
+          <div class="mt-9 flex flex-wrap gap-4">
+            <a href="#projects"
+              class="rounded-lg bg-blue-600 px-6 py-3 font-medium transition duration-300 hover:-translate-y-1 hover:bg-blue-500 hover:shadow-lg hover:shadow-blue-500/25">
+              View Projects
+            </a>
+
+            <a href="mailto:emailkamu@example.com"
+              class="rounded-lg border border-white/20 px-6 py-3 font-medium text-gray-200 transition duration-300 hover:-translate-y-1 hover:border-blue-400 hover:text-blue-400">
+              Contact Me
+            </a>
+          </div>
+
+          <div class="mt-10 flex items-center gap-5 text-sm text-gray-500">
+            <a href="https://github.com/yescode23" target="_blank" rel="noreferrer"
+              class="transition hover:text-blue-400">
+              GitHub ↗
+            </a>
+            <span class="h-1 w-1 rounded-full bg-gray-600"></span>
+            <span>Indonesia</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
 </html>
